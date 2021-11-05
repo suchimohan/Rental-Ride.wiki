@@ -19,8 +19,8 @@
 * All users can view reviews for respective cars.
 
 ## 5. Production README
-Brief explanation of what the app is and does.
-How to start development environment
-Technologies used
-Link to live site
-Link to Wiki docs
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
