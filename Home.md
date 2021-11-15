@@ -6,3 +6,4 @@ Rental-Ride, an Airbnb clone, is an application that allows users to rent a car 
 
 ## [MVP Feature List](https://github.com/suchimohan/Rental-Ride/wiki/MVP-Feature-List)
 
+## [Database Schema](https://github.com/suchimohan/Rental-Ride/wiki/Database-Schema)
