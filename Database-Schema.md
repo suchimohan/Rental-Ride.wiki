@@ -6,7 +6,6 @@
 | username    | string(30)    | not null , unique  |
 | email       | string(256)    | not null, unique   |
 | hashed password    | string    | not null|
-| biography   | string      |            |
 |city | string |            |
 | profilePhotoURL  | string    | |
 
