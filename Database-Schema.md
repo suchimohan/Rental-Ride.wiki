@@ -15,7 +15,7 @@
 |-------------|-----------|------------|
 | id          | integer   | PK not null|
 | userId    | integer   | not null FK  |
-| name       | string    | not null, unique   |
+| name       | string    | not null   |
 | model   | string    | not null|
 | numberOfSeats   | integer      |  not null |
 |features | string | not null         |
